@@ -1,0 +1,11 @@
+public class Travessia {
+    public static void main(String[]args){
+
+	String objeto1 = "cabra";
+	String objeto2 = "lobo";
+	String objeto3 = "repolho";
+	String story = " Um fazendeiro comprou um objeto2, uma objeto1 e um objeto3. No caminho de volta para casa, o fazendeiro chegou à margem de um rio e alugou um barco. Mas para atravessar o rio de barco, o fazendeiro só podia levar consigo e uma única das suas compras. Se deixados sozinhos, o objeto2 comeria a objeto1 ou a objeto1 comeria o objeto3.  O desafio do fazendeiro era levar a si mesmo e suas compras para a outra margem do rio, deixando cada compra intacta. Após pensar um pouco ele descobriu a solução: levar a objeto1 primeiro, voltar e levar o objeto2, trazer a objeto1 de volta e levar o objeto3, assim retornando para buscar a objeto1.";
+	System.out.println(story);
+
+     }
+}
